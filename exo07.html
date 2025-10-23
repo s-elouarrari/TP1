@@ -1,0 +1,56 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exo 7</title>
+</head>
+<body>
+    <h1><u>Creé un compte</u></h1>
+    <form action="" method="post">
+    <fieldset  style="width: 500px;">
+        <legend><b>Identité :</b></legend>
+            <label for="nom">Nom &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </label>
+            <input type="text" name="Nom" id="nom" required>
+            <br><br>
+            <label for="prenom">Prénom &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+            <input type="text" name="Prénom" id="prenom" required>
+            <br><br>
+            <label for="date_naissance">Date de naissance&nbsp;</label>
+            <input type="date" name="Date de naissance" id="date_naissance"  min="1990/01/01" max="2025/10/23" required>
+            <br><br>
+    </fieldset>
+    <fieldset  style="width: 500px;">
+        <legend><b>Contact :</b></legend>
+        <label for="numéro">Téléphone&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input type="tel" pattern=":^0[5-7]\d{8}$" name="Téléphone" id="numéro" title="05../06../07..">
+        <br><br>
+        <label for="site">Site personel &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input type="url" name="Site Personel" id="site">
+    </fieldset>
+    <fieldset  style="width: 500px;">
+        <legend><b> Sécurité :</b></legend>
+        <label for="pass">Mot de passe &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input type="password" name="Mot de passe" id="pass" minlength="8" required>
+        <br><br>
+        <label for="confirmation">Confirmation &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <input type="password" name="Confirmation" id="confirmation" minlength="8" required>
+
+    </fieldset>
+    <fieldset style="width: 500px;">
+        <legend><b>Préférance :</b></legend>
+        <input type="checkbox" name="Newsletter" id="news">
+        <label for="news">Newsletter</label>
+        <br><br>
+        <label >Rôle: </label>
+        <input checked type="radio" name="role" id="Étudiant">
+        <label for="Étudiant">Étudiant</label>
+        <input type="radio" name="role" id="Prof">
+        <label for="Prof">Prof</label>
+
+    </fieldset>
+    <input type="submit" value="Créer un compte">
+    </form>
+    
+</body>
+</html>

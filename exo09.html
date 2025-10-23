@@ -1,0 +1,47 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exo 9</title>
+</head>
+<body>
+
+    <a href="#main">Aller au contenu</a>
+
+    <header>
+        <h1>Accessibilité & Médias en HTML5</h1>
+        <nav>
+            <ul>
+                <li><a href="#image">Image</a></li>
+                <li><a href="#audio">Audio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="0">
+
+        <section id="image">
+            <h2>Image illustrative</h2>
+            <figure>
+                <img src="Firefox Logo Sticker.jpg" alt="Logo du navigateur Firefox" width="200" height="200">
+                <figcaption>Logo officiel de Mozilla Firefox</figcaption>
+            </figure>
+        </section>
+
+        <section id="audio">
+            <h2>Extrait audio</h2>
+            <audio controls>
+                <source src="extrait.mp3" type="audio/mpeg">
+                Audio non disponible
+            </audio>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <p>© 2025 Exercice 9 — Accessibilité & Médias</p>
+    </footer>
+
+</body>
+</html>
